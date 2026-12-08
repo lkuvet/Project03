@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 6080352709097218708}
   - component: {fileID: 7498587162521764908}
   - component: {fileID: 5860626239804587647}
+  - component: {fileID: 7345675563022376273}
   m_Layer: 7
   m_Name: PlayerCharacter
   m_TagString: Untagged
@@ -124,6 +125,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   _input: {fileID: 0}
   _moveSpeed: 2
+  _jumpForce: 7
+  _groundLayer:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!114 &7498587162521764908
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -152,11 +157,23 @@ MonoBehaviour:
   _currentHealth: 100
   _deathParticles: {fileID: 0}
   _healthMax: 100
-  _damagedSound: {fileID: 0}
-  _killSound: {fileID: 0}
+  _damagedSound: {fileID: 8300000, guid: e5f547fc9a44c5d4fb052319debdcb4a, type: 3}
+  _killSound: {fileID: 8300000, guid: 7198ebfd3900ddb429890e9bc67b64b3, type: 3}
   OnKilled:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &7345675563022376273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5140455333427760135}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b283c6c065b2b4eaa6be118020f37e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Unit
 --- !u!1 &5346367752689036075
 GameObject:
   m_ObjectHideFlags: 0

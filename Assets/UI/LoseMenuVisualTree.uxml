@@ -1,0 +1,7 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/buttons.uss?fileID=7433441132597879392&amp;guid=8a91224cf72356648a15e68684d81edb&amp;type=3#buttons"/>
+    <ui:VisualElement name="Main" style="flex-grow: 1; margin-top: 0; background-color: rgba(0, 80, 111, 0.388); height: 200px;">
+        <ui:Label text="You Lose!" name="YouLoseLabel" style="-unity-font-style: bold; color: rgb(255, 255, 255); font-size: 150px; -unity-text-align: middle-center; letter-spacing: 10px; margin-top: 50%;"/>
+        <ui:Button text="Main Menu" name="LoseMenuButton" class="button" style="background-color: rgb(142, 223, 255); -unity-font-style: bold; font-size: 50px; letter-spacing: 5px; background-size: 50px 2%; margin-right: 15%; align-items: center; justify-content: space-between; align-self: center; margin-left: 15%;"/>
+    </ui:VisualElement>
+</ui:UXML>

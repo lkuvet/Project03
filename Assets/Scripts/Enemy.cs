@@ -4,7 +4,6 @@ public class Enemy : MonoBehaviour
 {
     private PlayerCharacter _player;
     [SerializeField] private float _moveSpeed = 1;
-
     private Rigidbody2D _rigidbody2D;
 
     public void Initialize(PlayerCharacter player)

@@ -1,0 +1,13 @@
+:root {
+}
+
+.button {
+}
+
+.button:hover {
+    -unity-background-image-tint-color: rgb(153, 55, 55);
+}
+
+.button:active {
+    background-color: rgb(255, 23, 23);
+}

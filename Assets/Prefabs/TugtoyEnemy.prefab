@@ -65,8 +65,8 @@ MonoBehaviour:
   _currentHealth: 50
   _deathParticles: {fileID: 0}
   _healthMax: 50
-  _damagedSound: {fileID: 0}
-  _killSound: {fileID: 0}
+  _damagedSound: {fileID: 8300000, guid: cc9581346a332634cad8fec64f5bbed5, type: 3}
+  _killSound: {fileID: 8300000, guid: c92e91be2efb4964bb3d573f6ccba56f, type: 3}
   OnKilled:
     m_PersistentCalls:
       m_Calls: []

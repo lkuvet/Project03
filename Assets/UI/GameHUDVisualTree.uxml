@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="LoseMenuVisualTree" src="project://database/Assets/UI/LoseMenuVisualTree.uxml?fileID=9197481963319205126&amp;guid=7773809c94075c24faa1317dc461a2c8&amp;type=3#LoseMenuVisualTree"/>
+    <ui:Template name="PlayerHUDVisualTree" src="project://database/Assets/UI/PlayerHUDVisualTree.uxml?fileID=9197481963319205126&amp;guid=f96f58f2d91e63a42944408447c3a6fb&amp;type=3#PlayerHUDVisualTree"/>
+    <ui:Template name="WinMenuVisualTree" src="project://database/Assets/UI/WinMenuVisualTree.uxml?fileID=9197481963319205126&amp;guid=95825f9c89159bb408be84136dec2b24&amp;type=3#WinMenuVisualTree"/>
+    <ui:Instance template="PlayerHUDVisualTree" name="PlayerHUDVisualTree" style="flex-grow: 1;"/>
+    <ui:Instance template="LoseMenuVisualTree" name="LoseMenuVisualTree" style="flex-grow: 1;"/>
+    <ui:Instance template="WinMenuVisualTree" name="WinMenuVisualTree" style="flex-grow: 1;"/>
+</ui:UXML>

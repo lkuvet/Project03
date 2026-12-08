@@ -20,6 +20,8 @@ public class EnemySpawner : MonoBehaviour
     private int _maxSpawnAttempts = 4;
     private float _timeSinceLastSpawnRateChange = 0;
     private Coroutine _spawnRoutine;
+    [SerializeField] private Transform _spawnCenter;
+
 
     public void Spawn(Enemy enemyToSpawn, Vector2 position)
     {
@@ -52,15 +54,6 @@ public class EnemySpawner : MonoBehaviour
                 Debug.Log("Spawn: " + spawnPoint);
                 Spawn(ChooseRandomEnemy(), spawnPoint);
             }
-            //while (true)
-            // {
-            //  yield return new WaitForSeconds(_spawnRate);
-            // spawnPoint = GetValidWorldSpawnPoint();
-            // if (spawnPoint != Vector2.zero)
-            // {
-            //    Debug.Log("Spawn: " + spawnPoint);
-            //    Spawn(ChooseRandomEnemy(), spawnPoint);
-            //   // }
         }
     }
 
@@ -77,25 +70,35 @@ public class EnemySpawner : MonoBehaviour
         _spawnRoutine = StartCoroutine(SpawnRoutine());
     }
 
+
     public Vector2 GetValidWorldSpawnPoint()
     {
-        Vector2 randomDirection = Random.insideUnitCircle.normalized;
-        Vector2 playerPos = new Vector2
-            (_playerCharacter.transform.position.x,
-            _playerCharacter.transform.position.y);
-        Vector2 testPoint = playerPos
-            + (randomDirection * _spawnDistanceFromPlayer);
+        Vector2 playerPos = new Vector2(
+            _playerCharacter.transform.position.x,
+            _playerCharacter.transform.position.y
+        );
+
+        Vector2 spawnDirection = Vector2.left;
+
+        Vector2 testPoint = playerPos +
+            (spawnDirection * _spawnDistanceFromPlayer);
+
         for (int i = 0; i < _maxSpawnAttempts; i++)
         {
-            if (Physics2D.OverlapCircle
-                (testPoint, .5f, _layersToTest) == null)
+            if (Physics2D.OverlapCircle(testPoint, .5f, _layersToTest) == null)
+            {
                 return testPoint;
+            }
             else
-                testPoint = new Vector2(testPoint.y, -testPoint.x);
+            {
+                testPoint += Vector2.left * 1f;
+            }
         }
+
         Debug.Log("Could not spawn");
-        return testPoint = Vector2.zero;
+        return Vector2.zero;
     }
+
 
     private Enemy ChooseRandomEnemy()
     {

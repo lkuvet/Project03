@@ -48,7 +48,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Projectile
   _rb: {fileID: 557628743111520727}
-  _spawnSound: {fileID: 0}
+  _spawnSound: {fileID: 8300000, guid: 437902862e0fe5d44b31c2ddf0c83f92, type: 3}
 --- !u!212 &7342250674550791000
 SpriteRenderer:
   serializedVersion: 2

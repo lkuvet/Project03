@@ -526,7 +526,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4606271088859068550, guid: c4366abb92ac936448aac3bd827f62d4, type: 3}
   m_PrefabInstance: {fileID: 1580604120}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 1580604121}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 22a1034d6accb6349bd6b06555814f43, type: 3}
@@ -587,8 +587,43 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4876358215026450716, guid: c4366abb92ac936448aac3bd827f62d4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1580604122}
+    - targetCorrespondingSourceObject: {fileID: 4876358215026450716, guid: c4366abb92ac936448aac3bd827f62d4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1580604123}
   m_SourcePrefab: {fileID: 100100000, guid: c4366abb92ac936448aac3bd827f62d4, type: 3}
+--- !u!1 &1580604121 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4876358215026450716, guid: c4366abb92ac936448aac3bd827f62d4, type: 3}
+  m_PrefabInstance: {fileID: 1580604120}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1580604122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1580604121}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0ae153a74e764e468e250312d5224ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameController
+--- !u!114 &1580604123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1580604121}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76d1ef298f8c88f40a5940fea378be7a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameFSM
 --- !u!1 &1799479169
 GameObject:
   m_ObjectHideFlags: 0
